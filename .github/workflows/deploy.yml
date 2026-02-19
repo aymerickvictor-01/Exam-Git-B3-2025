@@ -19,4 +19,4 @@ jobs:
         run: echo "La valeur du secret est ${{ secrets.DEPLOY_TOKEN }}"
 
       - name: Finish Deployment
-        run: echo "Déploiement terminé par Gilbert Franklin"
+        run: echo "Déploiement terminé par BABA A BABA VICTOR AYMERICK"
